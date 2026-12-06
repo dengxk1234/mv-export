@@ -1,0 +1,2942 @@
+[
+  {
+    "index": 0,
+    "text": "我在信息学联赛里拿了107分",
+    "start": 14.09,
+    "end": 17.98,
+    "chars": [
+      {
+        "char": "我",
+        "start": 14.09,
+        "end": 14.33,
+        "duration": 0.24
+      },
+      {
+        "char": "在",
+        "start": 14.33,
+        "end": 14.59,
+        "duration": 0.26
+      },
+      {
+        "char": "信",
+        "start": 14.59,
+        "end": 14.8,
+        "duration": 0.21
+      },
+      {
+        "char": "息",
+        "start": 14.8,
+        "end": 15.22,
+        "duration": 0.42
+      },
+      {
+        "char": "学",
+        "start": 15.22,
+        "end": 15.416,
+        "duration": 0.196
+      },
+      {
+        "char": "联",
+        "start": 15.416,
+        "end": 15.65,
+        "duration": 0.234
+      },
+      {
+        "char": "赛",
+        "start": 15.65,
+        "end": 15.87,
+        "duration": 0.22
+      },
+      {
+        "char": "里",
+        "start": 15.87,
+        "end": 16.037,
+        "duration": 0.167
+      },
+      {
+        "char": "拿",
+        "start": 16.037,
+        "end": 16.32,
+        "duration": 0.283
+      },
+      {
+        "char": "了",
+        "start": 16.32,
+        "end": 16.438,
+        "duration": 0.118
+      },
+      {
+        "char": "1",
+        "start": 16.438,
+        "end": 16.632,
+        "duration": 0.194
+      },
+      {
+        "char": "0",
+        "start": 16.632,
+        "end": 16.77,
+        "duration": 0.138
+      },
+      {
+        "char": "7",
+        "start": 16.77,
+        "end": 17.24,
+        "duration": 0.47
+      },
+      {
+        "char": "分",
+        "start": 17.24,
+        "end": 17.98,
+        "duration": 0.74
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "text": "离二等奖只差一分",
+    "start": 19.7,
+    "end": 22.602,
+    "chars": [
+      {
+        "char": "离",
+        "start": 19.7,
+        "end": 20.067,
+        "duration": 0.367
+      },
+      {
+        "char": "二",
+        "start": 20.067,
+        "end": 20.42,
+        "duration": 0.353
+      },
+      {
+        "char": "等",
+        "start": 20.42,
+        "end": 20.86,
+        "duration": 0.44
+      },
+      {
+        "char": "奖",
+        "start": 20.86,
+        "end": 21.3,
+        "duration": 0.44
+      },
+      {
+        "char": "只",
+        "start": 21.3,
+        "end": 21.57,
+        "duration": 0.27
+      },
+      {
+        "char": "差",
+        "start": 21.57,
+        "end": 22.039,
+        "duration": 0.469
+      },
+      {
+        "char": "一",
+        "start": 22.039,
+        "end": 22.371,
+        "duration": 0.332
+      },
+      {
+        "char": "分",
+        "start": 22.371,
+        "end": 22.602,
+        "duration": 0.231
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "text": "像差了一整个晨昏",
+    "start": 22.77,
+    "end": 25.67,
+    "chars": [
+      {
+        "char": "像",
+        "start": 22.77,
+        "end": 23.03,
+        "duration": 0.26
+      },
+      {
+        "char": "差",
+        "start": 23.03,
+        "end": 23.255,
+        "duration": 0.225
+      },
+      {
+        "char": "了",
+        "start": 23.255,
+        "end": 23.456,
+        "duration": 0.201
+      },
+      {
+        "char": "一",
+        "start": 23.456,
+        "end": 23.69,
+        "duration": 0.234
+      },
+      {
+        "char": "整",
+        "start": 23.69,
+        "end": 23.92,
+        "duration": 0.23
+      },
+      {
+        "char": "个",
+        "start": 23.92,
+        "end": 24.1,
+        "duration": 0.18
+      },
+      {
+        "char": "晨",
+        "start": 24.1,
+        "end": 24.62,
+        "duration": 0.52
+      },
+      {
+        "char": "昏",
+        "start": 24.62,
+        "end": 25.67,
+        "duration": 1.05
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "text": "屏幕还亮着",
+    "start": 27.57,
+    "end": 29.242,
+    "chars": [
+      {
+        "char": "屏",
+        "start": 27.57,
+        "end": 27.803,
+        "duration": 0.233
+      },
+      {
+        "char": "幕",
+        "start": 27.803,
+        "end": 28.328,
+        "duration": 0.525
+      },
+      {
+        "char": "还",
+        "start": 28.328,
+        "end": 28.679,
+        "duration": 0.351
+      },
+      {
+        "char": "亮",
+        "start": 28.679,
+        "end": 29.138,
+        "duration": 0.459
+      },
+      {
+        "char": "着",
+        "start": 29.138,
+        "end": 29.242,
+        "duration": 0.104
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "text": "答案却没有回声",
+    "start": 29.4,
+    "end": 32.52,
+    "chars": [
+      {
+        "char": "答",
+        "start": 29.4,
+        "end": 29.85,
+        "duration": 0.45
+      },
+      {
+        "char": "案",
+        "start": 29.85,
+        "end": 30.15,
+        "duration": 0.3
+      },
+      {
+        "char": "却",
+        "start": 30.15,
+        "end": 30.46,
+        "duration": 0.31
+      },
+      {
+        "char": "没",
+        "start": 30.46,
+        "end": 30.78,
+        "duration": 0.32
+      },
+      {
+        "char": "有",
+        "start": 30.78,
+        "end": 31.12,
+        "duration": 0.34
+      },
+      {
+        "char": "回",
+        "start": 31.12,
+        "end": 31.67,
+        "duration": 0.55
+      },
+      {
+        "char": "声",
+        "start": 31.67,
+        "end": 32.52,
+        "duration": 0.85
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "text": "教练说写暴力算法",
+    "start": 33.61,
+    "end": 36.19,
+    "chars": [
+      {
+        "char": "教",
+        "start": 33.61,
+        "end": 33.91,
+        "duration": 0.3
+      },
+      {
+        "char": "练",
+        "start": 33.91,
+        "end": 34.35,
+        "duration": 0.44
+      },
+      {
+        "char": "说",
+        "start": 34.35,
+        "end": 34.629,
+        "duration": 0.279
+      },
+      {
+        "char": "写",
+        "start": 34.629,
+        "end": 34.854,
+        "duration": 0.225
+      },
+      {
+        "char": "暴",
+        "start": 34.854,
+        "end": 35.326,
+        "duration": 0.472
+      },
+      {
+        "char": "力",
+        "start": 35.326,
+        "end": 35.626,
+        "duration": 0.3
+      },
+      {
+        "char": "算",
+        "start": 35.626,
+        "end": 35.872,
+        "duration": 0.246
+      },
+      {
+        "char": "法",
+        "start": 35.872,
+        "end": 36.19,
+        "duration": 0.318
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "text": "可我还是没赢成",
+    "start": 36.33,
+    "end": 39.4,
+    "chars": [
+      {
+        "char": "可",
+        "start": 36.33,
+        "end": 36.56,
+        "duration": 0.23
+      },
+      {
+        "char": "我",
+        "start": 36.56,
+        "end": 36.85,
+        "duration": 0.29
+      },
+      {
+        "char": "还",
+        "start": 36.85,
+        "end": 37.2,
+        "duration": 0.35
+      },
+      {
+        "char": "是",
+        "start": 37.2,
+        "end": 37.44,
+        "duration": 0.24
+      },
+      {
+        "char": "没",
+        "start": 37.44,
+        "end": 37.739,
+        "duration": 0.299
+      },
+      {
+        "char": "赢",
+        "start": 37.739,
+        "end": 38.1,
+        "duration": 0.361
+      },
+      {
+        "char": "成",
+        "start": 38.1,
+        "end": 39.4,
+        "duration": 1.3
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "text": "我把每个样例都反复推演",
+    "start": 40.44,
+    "end": 44.01,
+    "chars": [
+      {
+        "char": "我",
+        "start": 40.44,
+        "end": 40.66,
+        "duration": 0.22
+      },
+      {
+        "char": "把",
+        "start": 40.66,
+        "end": 40.86,
+        "duration": 0.2
+      },
+      {
+        "char": "每",
+        "start": 40.86,
+        "end": 41.13,
+        "duration": 0.27
+      },
+      {
+        "char": "个",
+        "start": 41.13,
+        "end": 41.35,
+        "duration": 0.22
+      },
+      {
+        "char": "样",
+        "start": 41.35,
+        "end": 41.64,
+        "duration": 0.29
+      },
+      {
+        "char": "例",
+        "start": 41.64,
+        "end": 42.19,
+        "duration": 0.55
+      },
+      {
+        "char": "都",
+        "start": 42.19,
+        "end": 42.63,
+        "duration": 0.44
+      },
+      {
+        "char": "反",
+        "start": 42.63,
+        "end": 43.07,
+        "duration": 0.44
+      },
+      {
+        "char": "复",
+        "start": 43.07,
+        "end": 43.25,
+        "duration": 0.18
+      },
+      {
+        "char": "推",
+        "start": 43.25,
+        "end": 43.701,
+        "duration": 0.451
+      },
+      {
+        "char": "演",
+        "start": 43.701,
+        "end": 44.01,
+        "duration": 0.309
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "text": "把键盘敲得发烫",
+    "start": 44.15,
+    "end": 45.621,
+    "chars": [
+      {
+        "char": "把",
+        "start": 44.15,
+        "end": 44.3,
+        "duration": 0.15
+      },
+      {
+        "char": "键",
+        "start": 44.3,
+        "end": 44.57,
+        "duration": 0.27
+      },
+      {
+        "char": "盘",
+        "start": 44.57,
+        "end": 44.8,
+        "duration": 0.23
+      },
+      {
+        "char": "敲",
+        "start": 44.8,
+        "end": 45.02,
+        "duration": 0.22
+      },
+      {
+        "char": "得",
+        "start": 45.02,
+        "end": 45.23,
+        "duration": 0.21
+      },
+      {
+        "char": "发",
+        "start": 45.23,
+        "end": 45.44,
+        "duration": 0.21
+      },
+      {
+        "char": "烫",
+        "start": 45.44,
+        "end": 45.621,
+        "duration": 0.181
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "text": "还是差在那一线",
+    "start": 45.68,
+    "end": 47.402,
+    "chars": [
+      {
+        "char": "还",
+        "start": 45.68,
+        "end": 45.9,
+        "duration": 0.22
+      },
+      {
+        "char": "是",
+        "start": 45.9,
+        "end": 46.01,
+        "duration": 0.11
+      },
+      {
+        "char": "差",
+        "start": 46.01,
+        "end": 46.33,
+        "duration": 0.32
+      },
+      {
+        "char": "在",
+        "start": 46.33,
+        "end": 46.55,
+        "duration": 0.22
+      },
+      {
+        "char": "那",
+        "start": 46.55,
+        "end": 46.819,
+        "duration": 0.269
+      },
+      {
+        "char": "一",
+        "start": 46.819,
+        "end": 47.2,
+        "duration": 0.381
+      },
+      {
+        "char": "线",
+        "start": 47.2,
+        "end": 47.402,
+        "duration": 0.202
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "text": "明明已经很近",
+    "start": 47.594,
+    "end": 48.96,
+    "chars": [
+      {
+        "char": "明",
+        "start": 47.594,
+        "end": 47.72,
+        "duration": 0.126
+      },
+      {
+        "char": "明",
+        "start": 47.72,
+        "end": 47.836,
+        "duration": 0.116
+      },
+      {
+        "char": "已",
+        "start": 47.836,
+        "end": 48.051,
+        "duration": 0.215
+      },
+      {
+        "char": "经",
+        "start": 48.051,
+        "end": 48.221,
+        "duration": 0.17
+      },
+      {
+        "char": "很",
+        "start": 48.221,
+        "end": 48.511,
+        "duration": 0.29
+      },
+      {
+        "char": "近",
+        "start": 48.511,
+        "end": 48.96,
+        "duration": 0.449
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "text": "近到看见终点",
+    "start": 49.1,
+    "end": 50.52,
+    "chars": [
+      {
+        "char": "近",
+        "start": 49.1,
+        "end": 49.33,
+        "duration": 0.23
+      },
+      {
+        "char": "到",
+        "start": 49.33,
+        "end": 49.55,
+        "duration": 0.22
+      },
+      {
+        "char": "看",
+        "start": 49.55,
+        "end": 49.76,
+        "duration": 0.21
+      },
+      {
+        "char": "见",
+        "start": 49.76,
+        "end": 50.0,
+        "duration": 0.24
+      },
+      {
+        "char": "终",
+        "start": 50.0,
+        "end": 50.24,
+        "duration": 0.24
+      },
+      {
+        "char": "点",
+        "start": 50.24,
+        "end": 50.52,
+        "duration": 0.28
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "text": "可那一点点遗憾",
+    "start": 50.66,
+    "end": 52.101,
+    "chars": [
+      {
+        "char": "可",
+        "start": 50.66,
+        "end": 50.89,
+        "duration": 0.23
+      },
+      {
+        "char": "那",
+        "start": 50.89,
+        "end": 51.136,
+        "duration": 0.246
+      },
+      {
+        "char": "一",
+        "start": 51.136,
+        "end": 51.3,
+        "duration": 0.164
+      },
+      {
+        "char": "点",
+        "start": 51.3,
+        "end": 51.54,
+        "duration": 0.24
+      },
+      {
+        "char": "点",
+        "start": 51.54,
+        "end": 51.759,
+        "duration": 0.219
+      },
+      {
+        "char": "遗",
+        "start": 51.759,
+        "end": 51.94,
+        "duration": 0.181
+      },
+      {
+        "char": "憾",
+        "start": 51.94,
+        "end": 52.101,
+        "duration": 0.161
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "text": "最会把人击穿",
+    "start": 52.19,
+    "end": 55.35,
+    "chars": [
+      {
+        "char": "最",
+        "start": 52.19,
+        "end": 52.62,
+        "duration": 0.43
+      },
+      {
+        "char": "会",
+        "start": 52.62,
+        "end": 53.05,
+        "duration": 0.43
+      },
+      {
+        "char": "把",
+        "start": 53.05,
+        "end": 53.3,
+        "duration": 0.25
+      },
+      {
+        "char": "人",
+        "start": 53.3,
+        "end": 53.49,
+        "duration": 0.19
+      },
+      {
+        "char": "击",
+        "start": 53.49,
+        "end": 53.78,
+        "duration": 0.29
+      },
+      {
+        "char": "穿",
+        "start": 53.78,
+        "end": 55.35,
+        "duration": 1.57
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "text": "就差一分",
+    "start": 56.25,
+    "end": 58.47,
+    "chars": [
+      {
+        "char": "就",
+        "start": 56.25,
+        "end": 56.443,
+        "duration": 0.193
+      },
+      {
+        "char": "差",
+        "start": 56.443,
+        "end": 57.032,
+        "duration": 0.589
+      },
+      {
+        "char": "一",
+        "start": 57.032,
+        "end": 57.398,
+        "duration": 0.366
+      },
+      {
+        "char": "分",
+        "start": 57.398,
+        "end": 58.47,
+        "duration": 1.072
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "text": "我的心却掉了分",
+    "start": 58.68,
+    "end": 61.95,
+    "chars": [
+      {
+        "char": "我",
+        "start": 58.68,
+        "end": 58.93,
+        "duration": 0.25
+      },
+      {
+        "char": "的",
+        "start": 58.93,
+        "end": 59.15,
+        "duration": 0.22
+      },
+      {
+        "char": "心",
+        "start": 59.15,
+        "end": 59.57,
+        "duration": 0.42
+      },
+      {
+        "char": "却",
+        "start": 59.57,
+        "end": 59.99,
+        "duration": 0.42
+      },
+      {
+        "char": "掉",
+        "start": 59.99,
+        "end": 60.44,
+        "duration": 0.45
+      },
+      {
+        "char": "了",
+        "start": 60.44,
+        "end": 60.541,
+        "duration": 0.101
+      },
+      {
+        "char": "分",
+        "start": 60.541,
+        "end": 61.95,
+        "duration": 1.409
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "text": "明明那么认真",
+    "start": 62.38,
+    "end": 65.29,
+    "chars": [
+      {
+        "char": "明",
+        "start": 62.38,
+        "end": 62.61,
+        "duration": 0.23
+      },
+      {
+        "char": "明",
+        "start": 62.61,
+        "end": 63.0,
+        "duration": 0.39
+      },
+      {
+        "char": "那",
+        "start": 63.0,
+        "end": 63.4,
+        "duration": 0.4
+      },
+      {
+        "char": "么",
+        "start": 63.4,
+        "end": 63.9,
+        "duration": 0.5
+      },
+      {
+        "char": "认",
+        "start": 63.9,
+        "end": 64.18,
+        "duration": 0.28
+      },
+      {
+        "char": "真",
+        "start": 64.18,
+        "end": 65.29,
+        "duration": 1.11
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "text": "还是输了这一次青春",
+    "start": 65.61,
+    "end": 69.71,
+    "chars": [
+      {
+        "char": "还",
+        "start": 65.61,
+        "end": 65.908,
+        "duration": 0.298
+      },
+      {
+        "char": "是",
+        "start": 65.908,
+        "end": 66.124,
+        "duration": 0.216
+      },
+      {
+        "char": "输",
+        "start": 66.124,
+        "end": 66.34,
+        "duration": 0.216
+      },
+      {
+        "char": "了",
+        "start": 66.34,
+        "end": 66.556,
+        "duration": 0.216
+      },
+      {
+        "char": "这",
+        "start": 66.556,
+        "end": 66.792,
+        "duration": 0.236
+      },
+      {
+        "char": "一",
+        "start": 66.792,
+        "end": 66.947,
+        "duration": 0.155
+      },
+      {
+        "char": "次",
+        "start": 66.947,
+        "end": 67.472,
+        "duration": 0.525
+      },
+      {
+        "char": "青",
+        "start": 67.472,
+        "end": 67.597,
+        "duration": 0.125
+      },
+      {
+        "char": "春",
+        "start": 67.597,
+        "end": 69.71,
+        "duration": 2.113
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "text": "如果努力能换来更好的可能",
+    "start": 70.18,
+    "end": 73.94,
+    "chars": [
+      {
+        "char": "如",
+        "start": 70.18,
+        "end": 70.43,
+        "duration": 0.25
+      },
+      {
+        "char": "果",
+        "start": 70.43,
+        "end": 70.67,
+        "duration": 0.24
+      },
+      {
+        "char": "努",
+        "start": 70.67,
+        "end": 70.87,
+        "duration": 0.2
+      },
+      {
+        "char": "力",
+        "start": 70.87,
+        "end": 71.07,
+        "duration": 0.2
+      },
+      {
+        "char": "能",
+        "start": 71.07,
+        "end": 71.29,
+        "duration": 0.22
+      },
+      {
+        "char": "换",
+        "start": 71.29,
+        "end": 71.718,
+        "duration": 0.428
+      },
+      {
+        "char": "来",
+        "start": 71.718,
+        "end": 71.97,
+        "duration": 0.252
+      },
+      {
+        "char": "更",
+        "start": 71.97,
+        "end": 72.37,
+        "duration": 0.4
+      },
+      {
+        "char": "好",
+        "start": 72.37,
+        "end": 72.8,
+        "duration": 0.43
+      },
+      {
+        "char": "的",
+        "start": 72.8,
+        "end": 73.22,
+        "duration": 0.42
+      },
+      {
+        "char": "可",
+        "start": 73.22,
+        "end": 73.69,
+        "duration": 0.47
+      },
+      {
+        "char": "能",
+        "start": 73.69,
+        "end": 73.94,
+        "duration": 0.25
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "text": "那我愿意再来一遍",
+    "start": 74.08,
+    "end": 75.882,
+    "chars": [
+      {
+        "char": "那",
+        "start": 74.08,
+        "end": 74.28,
+        "duration": 0.2
+      },
+      {
+        "char": "我",
+        "start": 74.28,
+        "end": 74.536,
+        "duration": 0.256
+      },
+      {
+        "char": "愿",
+        "start": 74.536,
+        "end": 74.76,
+        "duration": 0.224
+      },
+      {
+        "char": "意",
+        "start": 74.76,
+        "end": 75.01,
+        "duration": 0.25
+      },
+      {
+        "char": "再",
+        "start": 75.01,
+        "end": 75.219,
+        "duration": 0.209
+      },
+      {
+        "char": "来",
+        "start": 75.219,
+        "end": 75.43,
+        "duration": 0.211
+      },
+      {
+        "char": "一",
+        "start": 75.43,
+        "end": 75.63,
+        "duration": 0.2
+      },
+      {
+        "char": "遍",
+        "start": 75.63,
+        "end": 75.882,
+        "duration": 0.252
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "text": "再把自己证明",
+    "start": 76.07,
+    "end": 84,
+    "chars": [
+      {
+        "char": "再",
+        "start": 76.07,
+        "end": 76.29,
+        "duration": 0.22
+      },
+      {
+        "char": "把",
+        "start": 76.29,
+        "end": 76.49,
+        "duration": 0.2
+      },
+      {
+        "char": "自",
+        "start": 76.49,
+        "end": 76.96,
+        "duration": 0.47
+      },
+      {
+        "char": "己",
+        "start": 76.96,
+        "end": 77.28,
+        "duration": 0.32
+      },
+      {
+        "char": "证",
+        "start": 77.28,
+        "end": 77.7,
+        "duration": 0.42
+      },
+      {
+        "char": "明",
+        "start": 77.7,
+        "end": 84,
+        "duration": 6.3
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "text": "就差一分",
+    "start": 84.09,
+    "end": 86.72,
+    "chars": [
+      {
+        "char": "就",
+        "start": 84.09,
+        "end": 84.27,
+        "duration": 0.18
+      },
+      {
+        "char": "差",
+        "start": 84.27,
+        "end": 84.838,
+        "duration": 0.568
+      },
+      {
+        "char": "一",
+        "start": 84.838,
+        "end": 85.13,
+        "duration": 0.292
+      },
+      {
+        "char": "分",
+        "start": 85.13,
+        "end": 86.72,
+        "duration": 1.59
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "text": "眼泪也算数",
+    "start": 86.9,
+    "end": 89.79,
+    "chars": [
+      {
+        "char": "眼",
+        "start": 86.9,
+        "end": 87.384,
+        "duration": 0.484
+      },
+      {
+        "char": "泪",
+        "start": 87.384,
+        "end": 87.85,
+        "duration": 0.466
+      },
+      {
+        "char": "也",
+        "start": 87.85,
+        "end": 88.394,
+        "duration": 0.544
+      },
+      {
+        "char": "算",
+        "start": 88.394,
+        "end": 88.627,
+        "duration": 0.233
+      },
+      {
+        "char": "数",
+        "start": 88.627,
+        "end": 89.79,
+        "duration": 1.163
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "text": "我会把这次失落",
+    "start": 90.19,
+    "end": 91.9,
+    "chars": [
+      {
+        "char": "我",
+        "start": 90.19,
+        "end": 90.42,
+        "duration": 0.23
+      },
+      {
+        "char": "会",
+        "start": 90.42,
+        "end": 90.63,
+        "duration": 0.21
+      },
+      {
+        "char": "把",
+        "start": 90.63,
+        "end": 90.85,
+        "duration": 0.22
+      },
+      {
+        "char": "这",
+        "start": 90.85,
+        "end": 91.07,
+        "duration": 0.22
+      },
+      {
+        "char": "次",
+        "start": 91.07,
+        "end": 91.31,
+        "duration": 0.24
+      },
+      {
+        "char": "失",
+        "start": 91.31,
+        "end": 91.45,
+        "duration": 0.14
+      },
+      {
+        "char": "落",
+        "start": 91.45,
+        "end": 91.9,
+        "duration": 0.45
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "text": "写成下一次的路",
+    "start": 92.073,
+    "end": 96.99,
+    "chars": [
+      {
+        "char": "写",
+        "start": 92.073,
+        "end": 92.618,
+        "duration": 0.545
+      },
+      {
+        "char": "成",
+        "start": 92.618,
+        "end": 93.279,
+        "duration": 0.661
+      },
+      {
+        "char": "下",
+        "start": 93.279,
+        "end": 93.898,
+        "duration": 0.619
+      },
+      {
+        "char": "一",
+        "start": 93.898,
+        "end": 94.151,
+        "duration": 0.253
+      },
+      {
+        "char": "次",
+        "start": 94.151,
+        "end": 94.874,
+        "duration": 0.723
+      },
+      {
+        "char": "的",
+        "start": 94.874,
+        "end": 95.062,
+        "duration": 0.188
+      },
+      {
+        "char": "路",
+        "start": 95.062,
+        "end": 96.99,
+        "duration": 1.928
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "text": "哪怕暴力算法没能帮我冲破迷雾",
+    "start": 97.83,
+    "end": 103.37,
+    "chars": [
+      {
+        "char": "哪",
+        "start": 97.83,
+        "end": 98.03,
+        "duration": 0.2
+      },
+      {
+        "char": "怕",
+        "start": 98.03,
+        "end": 98.25,
+        "duration": 0.22
+      },
+      {
+        "char": "暴",
+        "start": 98.25,
+        "end": 98.48,
+        "duration": 0.23
+      },
+      {
+        "char": "力",
+        "start": 98.48,
+        "end": 98.69,
+        "duration": 0.21
+      },
+      {
+        "char": "算",
+        "start": 98.69,
+        "end": 98.9,
+        "duration": 0.21
+      },
+      {
+        "char": "法",
+        "start": 98.9,
+        "end": 99.09,
+        "duration": 0.19
+      },
+      {
+        "char": "没",
+        "start": 99.09,
+        "end": 99.55,
+        "duration": 0.46
+      },
+      {
+        "char": "能",
+        "start": 99.55,
+        "end": 99.8,
+        "duration": 0.25
+      },
+      {
+        "char": "帮",
+        "start": 99.8,
+        "end": 100.23,
+        "duration": 0.43
+      },
+      {
+        "char": "我",
+        "start": 100.23,
+        "end": 100.51,
+        "duration": 0.28
+      },
+      {
+        "char": "冲",
+        "start": 100.51,
+        "end": 101.09,
+        "duration": 0.58
+      },
+      {
+        "char": "破",
+        "start": 101.09,
+        "end": 101.66,
+        "duration": 0.57
+      },
+      {
+        "char": "迷",
+        "start": 101.66,
+        "end": 102.16,
+        "duration": 0.5
+      },
+      {
+        "char": "雾",
+        "start": 102.16,
+        "end": 103.37,
+        "duration": 1.21
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "text": "我也会继续向前",
+    "start": 103.87,
+    "end": 107.57,
+    "chars": [
+      {
+        "char": "我",
+        "start": 103.87,
+        "end": 104.074,
+        "duration": 0.204
+      },
+      {
+        "char": "也",
+        "start": 104.074,
+        "end": 104.33,
+        "duration": 0.256
+      },
+      {
+        "char": "会",
+        "start": 104.33,
+        "end": 104.74,
+        "duration": 0.41
+      },
+      {
+        "char": "继",
+        "start": 104.74,
+        "end": 105.06,
+        "duration": 0.32
+      },
+      {
+        "char": "续",
+        "start": 105.06,
+        "end": 105.42,
+        "duration": 0.36
+      },
+      {
+        "char": "向",
+        "start": 105.42,
+        "end": 105.83,
+        "duration": 0.41
+      },
+      {
+        "char": "前",
+        "start": 105.83,
+        "end": 107.57,
+        "duration": 1.74
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "text": "不认输",
+    "start": 111.63,
+    "end": 114.52,
+    "chars": [
+      {
+        "char": "不",
+        "start": 111.63,
+        "end": 112.18,
+        "duration": 0.55
+      },
+      {
+        "char": "认",
+        "start": 112.18,
+        "end": 112.57,
+        "duration": 0.39
+      },
+      {
+        "char": "输",
+        "start": 112.57,
+        "end": 114.52,
+        "duration": 1.95
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "text": "草稿纸上全是公式和未完成的梦",
+    "start": 120.41,
+    "end": 124.55,
+    "chars": [
+      {
+        "char": "草",
+        "start": 120.41,
+        "end": 120.64,
+        "duration": 0.23
+      },
+      {
+        "char": "稿",
+        "start": 120.64,
+        "end": 120.87,
+        "duration": 0.23
+      },
+      {
+        "char": "纸",
+        "start": 120.87,
+        "end": 121.08,
+        "duration": 0.21
+      },
+      {
+        "char": "上",
+        "start": 121.08,
+        "end": 121.31,
+        "duration": 0.23
+      },
+      {
+        "char": "全",
+        "start": 121.31,
+        "end": 121.55,
+        "duration": 0.24
+      },
+      {
+        "char": "是",
+        "start": 121.55,
+        "end": 121.72,
+        "duration": 0.17
+      },
+      {
+        "char": "公",
+        "start": 121.72,
+        "end": 121.97,
+        "duration": 0.25
+      },
+      {
+        "char": "式",
+        "start": 121.97,
+        "end": 122.2,
+        "duration": 0.23
+      },
+      {
+        "char": "和",
+        "start": 122.2,
+        "end": 122.36,
+        "duration": 0.16
+      },
+      {
+        "char": "未",
+        "start": 122.36,
+        "end": 122.6,
+        "duration": 0.24
+      },
+      {
+        "char": "完",
+        "start": 122.6,
+        "end": 122.97,
+        "duration": 0.37
+      },
+      {
+        "char": "成",
+        "start": 122.97,
+        "end": 123.3,
+        "duration": 0.33
+      },
+      {
+        "char": "的",
+        "start": 123.3,
+        "end": 123.661,
+        "duration": 0.361
+      },
+      {
+        "char": "梦",
+        "start": 123.661,
+        "end": 124.55,
+        "duration": 0.889
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "text": "夜里台灯陪我",
+    "start": 126.66,
+    "end": 128.78,
+    "chars": [
+      {
+        "char": "夜",
+        "start": 126.66,
+        "end": 126.99,
+        "duration": 0.33
+      },
+      {
+        "char": "里",
+        "start": 126.99,
+        "end": 127.27,
+        "duration": 0.28
+      },
+      {
+        "char": "台",
+        "start": 127.27,
+        "end": 127.65,
+        "duration": 0.38
+      },
+      {
+        "char": "灯",
+        "start": 127.65,
+        "end": 128.05,
+        "duration": 0.4
+      },
+      {
+        "char": "陪",
+        "start": 128.05,
+        "end": 128.441,
+        "duration": 0.391
+      },
+      {
+        "char": "我",
+        "start": 128.441,
+        "end": 128.78,
+        "duration": 0.339
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "text": "把孤独照得很重",
+    "start": 128.92,
+    "end": 131.81,
+    "chars": [
+      {
+        "char": "把",
+        "start": 128.92,
+        "end": 129.12,
+        "duration": 0.2
+      },
+      {
+        "char": "孤",
+        "start": 129.12,
+        "end": 129.33,
+        "duration": 0.21
+      },
+      {
+        "char": "独",
+        "start": 129.33,
+        "end": 129.54,
+        "duration": 0.21
+      },
+      {
+        "char": "照",
+        "start": 129.54,
+        "end": 129.78,
+        "duration": 0.24
+      },
+      {
+        "char": "得",
+        "start": 129.78,
+        "end": 129.98,
+        "duration": 0.2
+      },
+      {
+        "char": "很",
+        "start": 129.98,
+        "end": 130.25,
+        "duration": 0.27
+      },
+      {
+        "char": "重",
+        "start": 130.25,
+        "end": 131.81,
+        "duration": 1.56
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "text": "教练说别灰心",
+    "start": 133.59,
+    "end": 135.75,
+    "chars": [
+      {
+        "char": "教",
+        "start": 133.59,
+        "end": 133.878,
+        "duration": 0.288
+      },
+      {
+        "char": "练",
+        "start": 133.878,
+        "end": 134.34,
+        "duration": 0.462
+      },
+      {
+        "char": "说",
+        "start": 134.34,
+        "end": 134.61,
+        "duration": 0.27
+      },
+      {
+        "char": "别",
+        "start": 134.61,
+        "end": 135.01,
+        "duration": 0.4
+      },
+      {
+        "char": "灰",
+        "start": 135.01,
+        "end": 135.36,
+        "duration": 0.35
+      },
+      {
+        "char": "心",
+        "start": 135.36,
+        "end": 135.75,
+        "duration": 0.39
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "text": "先把问题拆清楚",
+    "start": 135.89,
+    "end": 138.49,
+    "chars": [
+      {
+        "char": "先",
+        "start": 135.89,
+        "end": 136.063,
+        "duration": 0.173
+      },
+      {
+        "char": "把",
+        "start": 136.063,
+        "end": 136.306,
+        "duration": 0.243
+      },
+      {
+        "char": "问",
+        "start": 136.306,
+        "end": 136.592,
+        "duration": 0.286
+      },
+      {
+        "char": "题",
+        "start": 136.592,
+        "end": 136.937,
+        "duration": 0.345
+      },
+      {
+        "char": "拆",
+        "start": 136.937,
+        "end": 137.228,
+        "duration": 0.291
+      },
+      {
+        "char": "清",
+        "start": 137.228,
+        "end": 137.693,
+        "duration": 0.465
+      },
+      {
+        "char": "楚",
+        "start": 137.693,
+        "end": 138.49,
+        "duration": 0.797
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "text": "可我最难拆的",
+    "start": 139.9,
+    "end": 142.04,
+    "chars": [
+      {
+        "char": "可",
+        "start": 139.9,
+        "end": 140.376,
+        "duration": 0.476
+      },
+      {
+        "char": "我",
+        "start": 140.376,
+        "end": 140.645,
+        "duration": 0.269
+      },
+      {
+        "char": "最",
+        "start": 140.645,
+        "end": 140.894,
+        "duration": 0.249
+      },
+      {
+        "char": "难",
+        "start": 140.894,
+        "end": 141.298,
+        "duration": 0.404
+      },
+      {
+        "char": "拆",
+        "start": 141.298,
+        "end": 141.536,
+        "duration": 0.238
+      },
+      {
+        "char": "的",
+        "start": 141.536,
+        "end": 142.04,
+        "duration": 0.504
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "text": "是那一分的痛楚",
+    "start": 142.29,
+    "end": 146.877,
+    "chars": [
+      {
+        "char": "是",
+        "start": 142.29,
+        "end": 142.623,
+        "duration": 0.333
+      },
+      {
+        "char": "那",
+        "start": 142.623,
+        "end": 142.921,
+        "duration": 0.298
+      },
+      {
+        "char": "一",
+        "start": 142.921,
+        "end": 143.247,
+        "duration": 0.326
+      },
+      {
+        "char": "分",
+        "start": 143.247,
+        "end": 143.528,
+        "duration": 0.281
+      },
+      {
+        "char": "的",
+        "start": 143.528,
+        "end": 143.736,
+        "duration": 0.208
+      },
+      {
+        "char": "痛",
+        "start": 143.736,
+        "end": 144.277,
+        "duration": 0.541
+      },
+      {
+        "char": "楚",
+        "start": 144.277,
+        "end": 146.877,
+        "duration": 2.6
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "text": "有些失败不是结束",
+    "start": 147.32,
+    "end": 149.21,
+    "chars": [
+      {
+        "char": "有",
+        "start": 147.32,
+        "end": 147.625,
+        "duration": 0.305
+      },
+      {
+        "char": "些",
+        "start": 147.625,
+        "end": 147.865,
+        "duration": 0.24
+      },
+      {
+        "char": "失",
+        "start": 147.865,
+        "end": 148.072,
+        "duration": 0.207
+      },
+      {
+        "char": "败",
+        "start": 148.072,
+        "end": 148.312,
+        "duration": 0.24
+      },
+      {
+        "char": "不",
+        "start": 148.312,
+        "end": 148.573,
+        "duration": 0.261
+      },
+      {
+        "char": "是",
+        "start": 148.573,
+        "end": 148.78,
+        "duration": 0.207
+      },
+      {
+        "char": "结",
+        "start": 148.78,
+        "end": 148.89,
+        "duration": 0.11
+      },
+      {
+        "char": "束",
+        "start": 148.89,
+        "end": 149.21,
+        "duration": 0.32
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "text": "是提醒我还年轻",
+    "start": 149.35,
+    "end": 152.25,
+    "chars": [
+      {
+        "char": "是",
+        "start": 149.35,
+        "end": 149.55,
+        "duration": 0.2
+      },
+      {
+        "char": "提",
+        "start": 149.55,
+        "end": 149.79,
+        "duration": 0.24
+      },
+      {
+        "char": "醒",
+        "start": 149.79,
+        "end": 149.97,
+        "duration": 0.18
+      },
+      {
+        "char": "我",
+        "start": 149.97,
+        "end": 150.23,
+        "duration": 0.26
+      },
+      {
+        "char": "还",
+        "start": 150.23,
+        "end": 150.67,
+        "duration": 0.44
+      },
+      {
+        "char": "年",
+        "start": 150.67,
+        "end": 151.16,
+        "duration": 0.49
+      },
+      {
+        "char": "轻",
+        "start": 151.16,
+        "end": 152.25,
+        "duration": 1.09
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "text": "有些遗憾会发光",
+    "start": 153.84,
+    "end": 156.462,
+    "chars": [
+      {
+        "char": "有",
+        "start": 153.84,
+        "end": 154.374,
+        "duration": 0.534
+      },
+      {
+        "char": "些",
+        "start": 154.374,
+        "end": 154.717,
+        "duration": 0.343
+      },
+      {
+        "char": "遗",
+        "start": 154.717,
+        "end": 154.971,
+        "duration": 0.254
+      },
+      {
+        "char": "憾",
+        "start": 154.971,
+        "end": 155.709,
+        "duration": 0.738
+      },
+      {
+        "char": "会",
+        "start": 155.709,
+        "end": 156.001,
+        "duration": 0.292
+      },
+      {
+        "char": "发",
+        "start": 156.001,
+        "end": 156.281,
+        "duration": 0.28
+      },
+      {
+        "char": "光",
+        "start": 156.281,
+        "end": 156.462,
+        "duration": 0.181
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "text": "在下一次黎明",
+    "start": 156.53,
+    "end": 160.18,
+    "chars": [
+      {
+        "char": "在",
+        "start": 156.53,
+        "end": 156.87,
+        "duration": 0.34
+      },
+      {
+        "char": "下",
+        "start": 156.87,
+        "end": 157.17,
+        "duration": 0.3
+      },
+      {
+        "char": "一",
+        "start": 157.17,
+        "end": 157.42,
+        "duration": 0.25
+      },
+      {
+        "char": "次",
+        "start": 157.42,
+        "end": 157.679,
+        "duration": 0.259
+      },
+      {
+        "char": "黎",
+        "start": 157.679,
+        "end": 158.1,
+        "duration": 0.421
+      },
+      {
+        "char": "明",
+        "start": 158.1,
+        "end": 160.18,
+        "duration": 2.08
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "text": "等我再站上赛场",
+    "start": 160.82,
+    "end": 163.34,
+    "chars": [
+      {
+        "char": "等",
+        "start": 160.82,
+        "end": 161.17,
+        "duration": 0.35
+      },
+      {
+        "char": "我",
+        "start": 161.17,
+        "end": 161.47,
+        "duration": 0.3
+      },
+      {
+        "char": "再",
+        "start": 161.47,
+        "end": 161.68,
+        "duration": 0.21
+      },
+      {
+        "char": "站",
+        "start": 161.68,
+        "end": 162.07,
+        "duration": 0.39
+      },
+      {
+        "char": "上",
+        "start": 162.07,
+        "end": 162.43,
+        "duration": 0.36
+      },
+      {
+        "char": "赛",
+        "start": 162.43,
+        "end": 162.89,
+        "duration": 0.46
+      },
+      {
+        "char": "场",
+        "start": 162.89,
+        "end": 163.34,
+        "duration": 0.45
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "text": "带着更稳的手",
+    "start": 163.48,
+    "end": 167.564,
+    "chars": [
+      {
+        "char": "带",
+        "start": 163.48,
+        "end": 164.101,
+        "duration": 0.621
+      },
+      {
+        "char": "着",
+        "start": 164.101,
+        "end": 164.479,
+        "duration": 0.378
+      },
+      {
+        "char": "更",
+        "start": 164.479,
+        "end": 165.085,
+        "duration": 0.606
+      },
+      {
+        "char": "稳",
+        "start": 165.085,
+        "end": 165.963,
+        "duration": 0.878
+      },
+      {
+        "char": "的",
+        "start": 165.963,
+        "end": 166.841,
+        "duration": 0.878
+      },
+      {
+        "char": "手",
+        "start": 166.841,
+        "end": 167.564,
+        "duration": 0.723
+      }
+    ]
+  },
+  {
+    "index": 41,
+    "text": "我会让今天的失望",
+    "start": 167.78,
+    "end": 171.043,
+    "chars": [
+      {
+        "char": "我",
+        "start": 167.78,
+        "end": 168.11,
+        "duration": 0.33
+      },
+      {
+        "char": "会",
+        "start": 168.11,
+        "end": 168.45,
+        "duration": 0.34
+      },
+      {
+        "char": "让",
+        "start": 168.45,
+        "end": 168.63,
+        "duration": 0.18
+      },
+      {
+        "char": "今",
+        "start": 168.63,
+        "end": 169.1,
+        "duration": 0.47
+      },
+      {
+        "char": "天",
+        "start": 169.1,
+        "end": 169.54,
+        "duration": 0.44
+      },
+      {
+        "char": "的",
+        "start": 169.54,
+        "end": 169.86,
+        "duration": 0.32
+      },
+      {
+        "char": "失",
+        "start": 169.86,
+        "end": 170.22,
+        "duration": 0.36
+      },
+      {
+        "char": "望",
+        "start": 170.22,
+        "end": 171.043,
+        "duration": 0.823
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "text": "变成明天的自由",
+    "start": 171.27,
+    "end": 175.575,
+    "chars": [
+      {
+        "char": "变",
+        "start": 171.27,
+        "end": 171.68,
+        "duration": 0.41
+      },
+      {
+        "char": "成",
+        "start": 171.68,
+        "end": 172.012,
+        "duration": 0.332
+      },
+      {
+        "char": "明",
+        "start": 172.012,
+        "end": 172.655,
+        "duration": 0.643
+      },
+      {
+        "char": "天",
+        "start": 172.655,
+        "end": 173.165,
+        "duration": 0.51
+      },
+      {
+        "char": "的",
+        "start": 173.165,
+        "end": 173.27,
+        "duration": 0.105
+      },
+      {
+        "char": "自",
+        "start": 173.27,
+        "end": 173.375,
+        "duration": 0.105
+      },
+      {
+        "char": "由",
+        "start": 173.375,
+        "end": 175.575,
+        "duration": 2.2
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "text": "就差一分",
+    "start": 176.25,
+    "end": 178.44,
+    "chars": [
+      {
+        "char": "就",
+        "start": 176.25,
+        "end": 176.53,
+        "duration": 0.28
+      },
+      {
+        "char": "差",
+        "start": 176.53,
+        "end": 176.99,
+        "duration": 0.46
+      },
+      {
+        "char": "一",
+        "start": 176.99,
+        "end": 177.38,
+        "duration": 0.39
+      },
+      {
+        "char": "分",
+        "start": 177.38,
+        "end": 178.44,
+        "duration": 1.06
+      }
+    ]
+  },
+  {
+    "index": 44,
+    "text": "我的心却掉了分",
+    "start": 178.67,
+    "end": 182.0,
+    "chars": [
+      {
+        "char": "我",
+        "start": 178.67,
+        "end": 178.91,
+        "duration": 0.24
+      },
+      {
+        "char": "的",
+        "start": 178.91,
+        "end": 179.07,
+        "duration": 0.16
+      },
+      {
+        "char": "心",
+        "start": 179.07,
+        "end": 179.5,
+        "duration": 0.43
+      },
+      {
+        "char": "却",
+        "start": 179.5,
+        "end": 180.0,
+        "duration": 0.5
+      },
+      {
+        "char": "掉",
+        "start": 180.0,
+        "end": 180.45,
+        "duration": 0.45
+      },
+      {
+        "char": "了",
+        "start": 180.45,
+        "end": 180.68,
+        "duration": 0.23
+      },
+      {
+        "char": "分",
+        "start": 180.68,
+        "end": 182.0,
+        "duration": 1.32
+      }
+    ]
+  },
+  {
+    "index": 45,
+    "text": "明明那么认真",
+    "start": 182.38,
+    "end": 185.3,
+    "chars": [
+      {
+        "char": "明",
+        "start": 182.38,
+        "end": 182.63,
+        "duration": 0.25
+      },
+      {
+        "char": "明",
+        "start": 182.63,
+        "end": 183.06,
+        "duration": 0.43
+      },
+      {
+        "char": "那",
+        "start": 183.06,
+        "end": 183.42,
+        "duration": 0.36
+      },
+      {
+        "char": "么",
+        "start": 183.42,
+        "end": 183.901,
+        "duration": 0.481
+      },
+      {
+        "char": "认",
+        "start": 183.901,
+        "end": 184.161,
+        "duration": 0.26
+      },
+      {
+        "char": "真",
+        "start": 184.161,
+        "end": 185.3,
+        "duration": 1.139
+      }
+    ]
+  },
+  {
+    "index": 46,
+    "text": "还是输了这一次青春",
+    "start": 185.62,
+    "end": 189.66,
+    "chars": [
+      {
+        "char": "还",
+        "start": 185.62,
+        "end": 185.88,
+        "duration": 0.26
+      },
+      {
+        "char": "是",
+        "start": 185.88,
+        "end": 186.11,
+        "duration": 0.23
+      },
+      {
+        "char": "输",
+        "start": 186.11,
+        "end": 186.31,
+        "duration": 0.2
+      },
+      {
+        "char": "了",
+        "start": 186.31,
+        "end": 186.53,
+        "duration": 0.22
+      },
+      {
+        "char": "这",
+        "start": 186.53,
+        "end": 186.799,
+        "duration": 0.269
+      },
+      {
+        "char": "一",
+        "start": 186.799,
+        "end": 186.98,
+        "duration": 0.181
+      },
+      {
+        "char": "次",
+        "start": 186.98,
+        "end": 187.36,
+        "duration": 0.38
+      },
+      {
+        "char": "青",
+        "start": 187.36,
+        "end": 187.66,
+        "duration": 0.3
+      },
+      {
+        "char": "春",
+        "start": 187.66,
+        "end": 189.66,
+        "duration": 2.0
+      }
+    ]
+  },
+  {
+    "index": 47,
+    "text": "如果努力能换来更好的可能",
+    "start": 190.19,
+    "end": 193.97,
+    "chars": [
+      {
+        "char": "如",
+        "start": 190.19,
+        "end": 190.44,
+        "duration": 0.25
+      },
+      {
+        "char": "果",
+        "start": 190.44,
+        "end": 190.65,
+        "duration": 0.21
+      },
+      {
+        "char": "努",
+        "start": 190.65,
+        "end": 190.86,
+        "duration": 0.21
+      },
+      {
+        "char": "力",
+        "start": 190.86,
+        "end": 191.07,
+        "duration": 0.21
+      },
+      {
+        "char": "能",
+        "start": 191.07,
+        "end": 191.27,
+        "duration": 0.2
+      },
+      {
+        "char": "换",
+        "start": 191.27,
+        "end": 191.72,
+        "duration": 0.45
+      },
+      {
+        "char": "来",
+        "start": 191.72,
+        "end": 191.97,
+        "duration": 0.25
+      },
+      {
+        "char": "更",
+        "start": 191.97,
+        "end": 192.4,
+        "duration": 0.43
+      },
+      {
+        "char": "好",
+        "start": 192.4,
+        "end": 192.81,
+        "duration": 0.41
+      },
+      {
+        "char": "的",
+        "start": 192.81,
+        "end": 193.2,
+        "duration": 0.39
+      },
+      {
+        "char": "可",
+        "start": 193.2,
+        "end": 193.69,
+        "duration": 0.49
+      },
+      {
+        "char": "能",
+        "start": 193.69,
+        "end": 193.97,
+        "duration": 0.28
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "text": "那我愿意再来一遍",
+    "start": 194.11,
+    "end": 195.882,
+    "chars": [
+      {
+        "char": "那",
+        "start": 194.11,
+        "end": 194.34,
+        "duration": 0.23
+      },
+      {
+        "char": "我",
+        "start": 194.34,
+        "end": 194.58,
+        "duration": 0.24
+      },
+      {
+        "char": "愿",
+        "start": 194.58,
+        "end": 194.75,
+        "duration": 0.17
+      },
+      {
+        "char": "意",
+        "start": 194.75,
+        "end": 195.0,
+        "duration": 0.25
+      },
+      {
+        "char": "再",
+        "start": 195.0,
+        "end": 195.219,
+        "duration": 0.219
+      },
+      {
+        "char": "来",
+        "start": 195.219,
+        "end": 195.44,
+        "duration": 0.221
+      },
+      {
+        "char": "一",
+        "start": 195.44,
+        "end": 195.65,
+        "duration": 0.21
+      },
+      {
+        "char": "遍",
+        "start": 195.65,
+        "end": 195.882,
+        "duration": 0.232
+      }
+    ]
+  },
+  {
+    "index": 49,
+    "text": "再把自己证明",
+    "start": 196.08,
+    "end": 204,
+    "chars": [
+      {
+        "char": "再",
+        "start": 196.08,
+        "end": 196.3,
+        "duration": 0.22
+      },
+      {
+        "char": "把",
+        "start": 196.3,
+        "end": 196.53,
+        "duration": 0.23
+      },
+      {
+        "char": "自",
+        "start": 196.53,
+        "end": 196.96,
+        "duration": 0.43
+      },
+      {
+        "char": "己",
+        "start": 196.96,
+        "end": 197.28,
+        "duration": 0.32
+      },
+      {
+        "char": "证",
+        "start": 197.28,
+        "end": 197.81,
+        "duration": 0.53
+      },
+      {
+        "char": "明",
+        "start": 197.81,
+        "end": 204,
+        "duration": 6.19
+      }
+    ]
+  },
+  {
+    "index": 50,
+    "text": "就差一分",
+    "start": 204.08,
+    "end": 206.74,
+    "chars": [
+      {
+        "char": "就",
+        "start": 204.08,
+        "end": 204.34,
+        "duration": 0.26
+      },
+      {
+        "char": "差",
+        "start": 204.34,
+        "end": 204.83,
+        "duration": 0.49
+      },
+      {
+        "char": "一",
+        "start": 204.83,
+        "end": 205.18,
+        "duration": 0.35
+      },
+      {
+        "char": "分",
+        "start": 205.18,
+        "end": 206.74,
+        "duration": 1.56
+      }
+    ]
+  },
+  {
+    "index": 51,
+    "text": "眼泪也算数",
+    "start": 206.92,
+    "end": 209.91,
+    "chars": [
+      {
+        "char": "眼",
+        "start": 206.92,
+        "end": 207.347,
+        "duration": 0.427
+      },
+      {
+        "char": "泪",
+        "start": 207.347,
+        "end": 207.829,
+        "duration": 0.482
+      },
+      {
+        "char": "也",
+        "start": 207.829,
+        "end": 208.249,
+        "duration": 0.42
+      },
+      {
+        "char": "算",
+        "start": 208.249,
+        "end": 208.61,
+        "duration": 0.361
+      },
+      {
+        "char": "数",
+        "start": 208.61,
+        "end": 209.91,
+        "duration": 1.3
+      }
+    ]
+  },
+  {
+    "index": 52,
+    "text": "我会把这次失落",
+    "start": 210.2,
+    "end": 212.01,
+    "chars": [
+      {
+        "char": "我",
+        "start": 210.2,
+        "end": 210.43,
+        "duration": 0.23
+      },
+      {
+        "char": "会",
+        "start": 210.43,
+        "end": 210.63,
+        "duration": 0.2
+      },
+      {
+        "char": "把",
+        "start": 210.63,
+        "end": 210.86,
+        "duration": 0.23
+      },
+      {
+        "char": "这",
+        "start": 210.86,
+        "end": 211.06,
+        "duration": 0.2
+      },
+      {
+        "char": "次",
+        "start": 211.06,
+        "end": 211.31,
+        "duration": 0.25
+      },
+      {
+        "char": "失",
+        "start": 211.31,
+        "end": 211.71,
+        "duration": 0.4
+      },
+      {
+        "char": "落",
+        "start": 211.71,
+        "end": 212.01,
+        "duration": 0.3
+      }
+    ]
+  },
+  {
+    "index": 53,
+    "text": "写成下一次的路",
+    "start": 212.15,
+    "end": 216.93,
+    "chars": [
+      {
+        "char": "写",
+        "start": 212.15,
+        "end": 212.582,
+        "duration": 0.432
+      },
+      {
+        "char": "成",
+        "start": 212.582,
+        "end": 213.19,
+        "duration": 0.608
+      },
+      {
+        "char": "下",
+        "start": 213.19,
+        "end": 213.716,
+        "duration": 0.526
+      },
+      {
+        "char": "一",
+        "start": 213.716,
+        "end": 214.02,
+        "duration": 0.304
+      },
+      {
+        "char": "次",
+        "start": 214.02,
+        "end": 214.698,
+        "duration": 0.678
+      },
+      {
+        "char": "的",
+        "start": 214.698,
+        "end": 215.085,
+        "duration": 0.387
+      },
+      {
+        "char": "路",
+        "start": 215.085,
+        "end": 216.93,
+        "duration": 1.845
+      }
+    ]
+  },
+  {
+    "index": 54,
+    "text": "哪怕暴力算法没能帮我冲破迷雾",
+    "start": 217.73,
+    "end": 223.31,
+    "chars": [
+      {
+        "char": "哪",
+        "start": 217.73,
+        "end": 218.021,
+        "duration": 0.291
+      },
+      {
+        "char": "怕",
+        "start": 218.021,
+        "end": 218.252,
+        "duration": 0.231
+      },
+      {
+        "char": "暴",
+        "start": 218.252,
+        "end": 218.473,
+        "duration": 0.221
+      },
+      {
+        "char": "力",
+        "start": 218.473,
+        "end": 218.694,
+        "duration": 0.221
+      },
+      {
+        "char": "算",
+        "start": 218.694,
+        "end": 218.915,
+        "duration": 0.221
+      },
+      {
+        "char": "法",
+        "start": 218.915,
+        "end": 219.115,
+        "duration": 0.2
+      },
+      {
+        "char": "没",
+        "start": 219.115,
+        "end": 219.556,
+        "duration": 0.441
+      },
+      {
+        "char": "能",
+        "start": 219.556,
+        "end": 219.797,
+        "duration": 0.241
+      },
+      {
+        "char": "帮",
+        "start": 219.797,
+        "end": 220.158,
+        "duration": 0.361
+      },
+      {
+        "char": "我",
+        "start": 220.158,
+        "end": 220.529,
+        "duration": 0.371
+      },
+      {
+        "char": "冲",
+        "start": 220.529,
+        "end": 221.08,
+        "duration": 0.551
+      },
+      {
+        "char": "破",
+        "start": 221.08,
+        "end": 221.661,
+        "duration": 0.581
+      },
+      {
+        "char": "迷",
+        "start": 221.661,
+        "end": 222.162,
+        "duration": 0.501
+      },
+      {
+        "char": "雾",
+        "start": 222.162,
+        "end": 223.31,
+        "duration": 1.148
+      }
+    ]
+  },
+  {
+    "index": 55,
+    "text": "我也会继续向前",
+    "start": 223.86,
+    "end": 227.78,
+    "chars": [
+      {
+        "char": "我",
+        "start": 223.86,
+        "end": 224.084,
+        "duration": 0.224
+      },
+      {
+        "char": "也",
+        "start": 224.084,
+        "end": 224.33,
+        "duration": 0.246
+      },
+      {
+        "char": "会",
+        "start": 224.33,
+        "end": 224.74,
+        "duration": 0.41
+      },
+      {
+        "char": "继",
+        "start": 224.74,
+        "end": 225.07,
+        "duration": 0.33
+      },
+      {
+        "char": "续",
+        "start": 225.07,
+        "end": 225.46,
+        "duration": 0.39
+      },
+      {
+        "char": "向",
+        "start": 225.46,
+        "end": 225.98,
+        "duration": 0.52
+      },
+      {
+        "char": "前",
+        "start": 225.98,
+        "end": 227.78,
+        "duration": 1.8
+      }
+    ]
+  },
+  {
+    "index": 56,
+    "text": "不认输",
+    "start": 232.182,
+    "end": 234.39,
+    "chars": [
+      {
+        "char": "不",
+        "start": 232.182,
+        "end": 232.272,
+        "duration": 0.09
+      },
+      {
+        "char": "认",
+        "start": 232.272,
+        "end": 232.594,
+        "duration": 0.322
+      },
+      {
+        "char": "输",
+        "start": 232.594,
+        "end": 234.39,
+        "duration": 1.796
+      }
+    ]
+  }
+]

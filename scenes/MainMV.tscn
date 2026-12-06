@@ -1,0 +1,178 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://scripts/mv_director.gd" id="1_director"]
+[ext_resource type="PackedScene" path="res://assets/models/lab_scene.glb" id="2_lab"]
+[ext_resource type="PackedScene" path="res://scenes/ScreenUI.tscn" id="3_screen"]
+[ext_resource type="PackedScene" path="res://scenes/PaperUI.tscn" id="4_paper"]
+[ext_resource type="PackedScene" path="res://scenes/BlackboardUI.tscn" id="5_bb"]
+[ext_resource type="PackedScene" path="res://scenes/ClimaxOverlay.tscn" id="6_climax"]
+[ext_resource type="Script" path="res://scripts/story_overlays.gd" id="7_overlays"]
+[ext_resource type="PackedScene" path="res://scenes/LyricHUD.tscn" id="8_lyrics"]
+[ext_resource type="PackedScene" path="res://scenes/FlashbackScenes.tscn" id="9_flashback"]
+[ext_resource type="PackedScene" path="res://scenes/FilmstripMontage.tscn" id="10_filmstrip"]
+[ext_resource type="PackedScene" path="res://scenes/HeartScene.tscn" id="11_heart"]
+
+[sub_resource type="Environment" id="Environment_default"]
+background_mode = 1
+background_color = Color(0.08, 0.05, 0.04, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.18, 0.22, 0.34, 1)
+ambient_light_energy = 0.12
+tonemap_mode = 3
+tonemap_exposure = 1.05
+tonemap_white = 2.4
+ssao_enabled = true
+ssao_radius = 0.55
+ssao_intensity = 2.2
+ssao_power = 1.6
+ssao_detail = 0.65
+glow_enabled = true
+glow_intensity = 0.65
+glow_strength = 0.85
+glow_bloom = 0.18
+glow_blend_mode = 2
+glow_hdr_threshold = 1.05
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.028
+volumetric_fog_albedo = Color(1, 0.94, 0.86, 1)
+volumetric_fog_anisotropy = 0.68
+volumetric_fog_length = 18.0
+volumetric_fog_ambient_inject = 0.05
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_main"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 1.85
+dof_blur_far_transition = 1.6
+dof_blur_near_enabled = true
+dof_blur_near_distance = 0.42
+dof_blur_near_transition = 0.28
+dof_blur_amount = 0.08
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hud"]
+bg_color = Color(0.04, 0.06, 0.1, 0.82)
+border_width_top = 1
+border_color = Color(0.35, 0.55, 0.85, 0.4)
+
+[node name="MainMV" type="Node3D"]
+script = ExtResource("1_director")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_default")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.866025, 0.5, 0, -0.5, 0.866025, -1, 2.2, 4)
+light_color = Color(1, 0.65, 0.32, 1)
+light_energy = 2.8
+light_angular_distance = 1.6
+shadow_enabled = true
+shadow_bias = 0.008
+shadow_normal_bias = 0.6
+shadow_blur = 1.35
+directional_shadow_mode = 0
+directional_shadow_max_distance = 10.0
+
+[node name="LampSpot" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0.866025, 0, -0.866025, 0.5, 0.48, 1.11, 0.08)
+visible = false
+light_color = Color(1, 0.78, 0.44, 1)
+light_energy = 5.2
+shadow_enabled = true
+shadow_bias = 0.012
+shadow_normal_bias = 0.5
+shadow_blur = 2.0
+spot_range = 3.5
+spot_attenuation = 1.25
+spot_angle = 52.0
+spot_angle_attenuation = 1.5
+
+[node name="RoomFillLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, -0.25)
+light_color = Color(0.48, 0.66, 0.98, 1)
+light_energy = 0.12
+omni_range = 4.5
+
+[node name="MainCamera" type="Camera3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.14, -0.58)
+attributes = SubResource("CameraAttributesPractical_main")
+current = true
+fov = 54.0
+near = 0.03
+far = 120.0
+
+[node name="LabWorld" type="Node3D" parent="."]
+
+[node name="LabModel" parent="LabWorld" instance=ExtResource("2_lab")]
+
+[node name="ScreenViewport" type="SubViewport" parent="LabWorld"]
+msaa_2d = 2
+size = Vector2i(2560, 1440)
+size_2d_override = Vector2i(1920, 1080)
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="ScreenUI" parent="LabWorld/ScreenViewport" instance=ExtResource("3_screen")]
+
+[node name="PaperViewport" type="SubViewport" parent="LabWorld"]
+msaa_2d = 2
+size = Vector2i(1024, 1448)
+render_target_update_mode = 4
+
+[node name="PaperUI" parent="LabWorld/PaperViewport" instance=ExtResource("4_paper")]
+
+[node name="BlackboardViewport" type="SubViewport" parent="LabWorld"]
+msaa_2d = 2
+size = Vector2i(1280, 720)
+render_target_update_mode = 4
+
+[node name="BlackboardUI" parent="LabWorld/BlackboardViewport" instance=ExtResource("5_bb")]
+
+[node name="ClimaxOverlay" parent="." instance=ExtResource("6_climax")]
+visible = false
+
+[node name="FlashbackScenes" parent="." instance=ExtResource("9_flashback")]
+
+[node name="FilmstripMontage" parent="." instance=ExtResource("10_filmstrip")]
+
+[node name="HeartScene" parent="." instance=ExtResource("11_heart")]
+
+[node name="StoryOverlays" type="CanvasLayer" parent="."]
+layer = 10
+script = ExtResource("7_overlays")
+
+[node name="LyricHUD" parent="." instance=ExtResource("8_lyrics")]
+
+[node name="PreviewHUD" type="CanvasLayer" parent="."]
+layer = 30
+
+[node name="Panel" type="PanelContainer" parent="PreviewHUD"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud")
+
+[node name="HBox" type="HBoxContainer" parent="PreviewHUD/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PlayBtn" type="Button" parent="PreviewHUD/Panel/HBox"]
+custom_minimum_size = Vector2(76, 30)
+layout_mode = 2
+text = "暂停"
+
+[node name="SeekSlider" type="HSlider" parent="PreviewHUD/Panel/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="TimeLabel" type="Label" parent="PreviewHUD/Panel/HBox"]
+custom_minimum_size = Vector2(140, 28)
+layout_mode = 2
+text = "00:00 / 04:05"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]

@@ -1,0 +1,181 @@
+name: "Godot Movie to 1080p 60fps MP4"
+description: "使用 Godot 4 Movie Maker 在 GitHub Actions 中渲染并导出 1080p 60fps H.264 MP4 视频"
+
+inputs:
+  godot-version:
+    description: "Godot 版本号（如 4.3-stable、4.4.1-stable）"
+    required: false
+    default: "4.4.1-stable"
+  project-path:
+    description: "Godot 项目目录（包含 project.godot）"
+    required: false
+    default: "."
+  scene:
+    description: "要渲染的场景路径（如 res://main.tscn，留空则使用项目主场景）"
+    required: false
+    default: ""
+  output-file:
+    description: "最终输出的 MP4 文件路径"
+    required: false
+    default: "output/movie_1080p60.mp4"
+  fps:
+    description: "固定帧率"
+    required: false
+    default: "60"
+  width:
+    description: "视频宽度"
+    required: false
+    default: "1920"
+  height:
+    description: "视频高度"
+    required: false
+    default: "1080"
+  quit-after:
+    description: "渲染指定帧数后自动退出（例如 60fps 渲染 10 秒填 600；0 表示由项目脚本自行 get_tree().quit()）"
+    required: false
+    default: "0"
+  rendering-method:
+    description: "渲染管线：gl_compatibility（CI 软渲染最稳最快）、mobile 或 forward_plus"
+    required: false
+    default: "gl_compatibility"
+  intermediate-format:
+    description: "Movie Maker 中间格式：avi（快，单文件上限 4GB）或 png（无损 PNG 序列 + WAV，适合长视频）"
+    required: false
+    default: "avi"
+  crf:
+    description: "FFmpeg libx264 CRF 画质参数（数值越小画质越高，推荐 16-20）"
+    required: false
+    default: "18"
+
+outputs:
+  mp4-path:
+    description: "生成的 MP4 文件路径"
+    value: ${{ inputs.output-file }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Install Xvfb, Mesa, and FFmpeg
+      shell: bash
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y --no-install-recommends \
+          xvfb \
+          ffmpeg \
+          libgl1-mesa-dri \
+          libglx-mesa0 \
+          mesa-vulkan-drivers \
+          libfontconfig1 \
+          unzip
+
+    - name: Cache Godot binary
+      id: cache-godot
+      uses: actions/cache@v4
+      with:
+        path: ~/.local/godot/${{ inputs.godot-version }}
+        key: godot-linux-${{ inputs.godot-version }}
+
+    - name: Download Godot
+      if: steps.cache-godot.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        set -euo pipefail
+        VER="${{ inputs.godot-version }}"
+        DIR="$HOME/.local/godot/$VER"
+        mkdir -p "$DIR"
+        URL="https://github.com/godotengine/godot-builds/releases/download/${VER}/Godot_v${VER}_linux.x86_64.zip"
+        curl -fL "$URL" -o /tmp/godot.zip
+        unzip -o /tmp/godot.zip -d "$DIR"
+        mv "$DIR/Godot_v${VER}_linux.x86_64" "$DIR/godot"
+        chmod +x "$DIR/godot"
+        rm -f /tmp/godot.zip
+
+    - name: Import project resources
+      shell: bash
+      run: |
+        GODOT="$HOME/.local/godot/${{ inputs.godot-version }}/godot"
+        "$GODOT" --headless --path "${{ inputs.project-path }}" --import --quit
+
+    - name: Render with Godot Movie Maker
+      shell: bash
+      run: |
+        set -euo pipefail
+        GODOT="$HOME/.local/godot/${{ inputs.godot-version }}/godot"
+        TMP_DIR="$(mktemp -d)"
+        echo "MOVIE_TMP_DIR=$TMP_DIR" >> "$GITHUB_ENV"
+
+        W="${{ inputs.width }}"
+        H="${{ inputs.height }}"
+        FPS="${{ inputs.fps }}"
+        METHOD="${{ inputs.rendering-method }}"
+        FMT="${{ inputs.intermediate-format }}"
+
+        if [ "$METHOD" = "gl_compatibility" ]; then
+          DRIVER="opengl3"
+          export LIBGL_ALWAYS_SOFTWARE=1
+        else
+          DRIVER="vulkan"
+        fi
+
+        if [ "$FMT" = "png" ]; then
+          mkdir -p "$TMP_DIR/frames"
+          MOVIE_TARGET="$TMP_DIR/frames/frame.png"
+        else
+          MOVIE_TARGET="$TMP_DIR/raw.avi"
+        fi
+
+        ARGS=(
+          --path "${{ inputs.project-path }}"
+          --write-movie "$MOVIE_TARGET"
+          --fixed-fps "$FPS"
+          --resolution "${W}x${H}"
+          --disable-vsync
+          --rendering-driver "$DRIVER"
+          --rendering-method "$METHOD"
+        )
+
+        if [ "${{ inputs.quit-after }}" != "0" ] && [ -n "${{ inputs.quit-after }}" ]; then
+          ARGS+=(--quit-after "${{ inputs.quit-after }}")
+        fi
+
+        if [ -n "${{ inputs.scene }}" ]; then
+          ARGS+=("${{ inputs.scene }}")
+        fi
+
+        xvfb-run -a -s "-screen 0 ${W}x${H}x24" "$GODOT" "${ARGS[@]}"
+
+    - name: Encode to 1080p 60fps MP4 via FFmpeg
+      shell: bash
+      run: |
+        set -euo pipefail
+        OUT="${{ inputs.output-file }}"
+        mkdir -p "$(dirname "$OUT")"
+
+        W="${{ inputs.width }}"
+        H="${{ inputs.height }}"
+        FPS="${{ inputs.fps }}"
+        CRF="${{ inputs.crf }}"
+        FMT="${{ inputs.intermediate-format }}"
+        VF="scale=${W}:${H}:force_original_aspect_ratio=decrease,pad=${W}:${H}:(ow-iw)/2:(oh-ih)/2,format=yuv420p"
+
+        if [ "$FMT" = "png" ]; then
+          if [ -f "$MOVIE_TMP_DIR/frames/frame.wav" ]; then
+            ffmpeg -y -framerate "$FPS" -i "$MOVIE_TMP_DIR/frames/frame%08d.png" \
+              -i "$MOVIE_TMP_DIR/frames/frame.wav" \
+              -vf "$VF" -r "$FPS" \
+              -c:v libx264 -preset slow -crf "$CRF" -pix_fmt yuv420p \
+              -c:a aac -b:a 192k -movflags +faststart "$OUT"
+          else
+            ffmpeg -y -framerate "$FPS" -i "$MOVIE_TMP_DIR/frames/frame%08d.png" \
+              -vf "$VF" -r "$FPS" \
+              -c:v libx264 -preset slow -crf "$CRF" -pix_fmt yuv420p \
+              -movflags +faststart "$OUT"
+          fi
+        else
+          ffmpeg -y -i "$MOVIE_TMP_DIR/raw.avi" \
+            -vf "$VF" -r "$FPS" \
+            -c:v libx264 -preset slow -crf "$CRF" -pix_fmt yuv420p \
+            -c:a aac -b:a 192k -movflags +faststart "$OUT"
+        fi
+
+        rm -rf "$MOVIE_TMP_DIR"
