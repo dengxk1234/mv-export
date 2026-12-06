@@ -8,9 +8,9 @@ on:
         required: false
         default: ""
       quit_after:
-        description: "总帧数（4:10 MV 约 15000 帧，15120 为安全兜底；0 为脚本自动退出）"
+        description: "总帧数（默认 15000 帧，覆盖 245.16s + 4.8s 全片）"
         required: false
-        default: "15120"
+        default: "15000"
       crf:
         description: "FFmpeg CRF 画质（16 接近视觉无损，18 体积更小）"
         required: false
