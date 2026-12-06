@@ -1,4 +1,4 @@
-name: Render Godot Movie (1080p 60fps MP4)
+name: Render Godot Movie (720p 60fps MP4)
 
 on:
   workflow_dispatch:
@@ -19,14 +19,14 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 350
     steps:
       - name: Checkout project
         uses: actions/checkout@v4
         with:
           lfs: true
 
-      - name: Render 1080p 60fps MP4
+      - name: Render 720p 60fps MP4
         id: render
         uses: ./
         with:
@@ -35,11 +35,11 @@ jobs:
           scene: ${{ inputs.scene }}
           quit-after: ${{ inputs.quit_after }}
           crf: ${{ inputs.crf }}
-          output-file: "dist/video_1080p60.mp4"
+          output-file: "dist/video_720p60.mp4"
 
       - name: Upload MP4 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: godot-movie-1080p60
+          name: godot-movie-720p60
           path: ${{ steps.render.outputs.mp4-path }}
           retention-days: 14
