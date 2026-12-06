@@ -8,35 +8,33 @@ on:
         required: false
         default: ""
       quit_after:
-        description: "总帧数（60fps 下 600 帧 = 10 秒；0 为脚本自动退出）"
+        description: "总帧数（4:10 MV 约 15000 帧，15120 为安全兜底；0 为脚本自动退出）"
         required: false
-        default: "600"
-      intermediate_format:
-        description: "中间格式（avi 或 png）"
-        type: choice
-        options:
-          - avi
-          - png
-        default: avi
+        default: "15120"
+      crf:
+        description: "FFmpeg CRF 画质（16 接近视觉无损，18 体积更小）"
+        required: false
+        default: "16"
 
 jobs:
   render:
     runs-on: ubuntu-latest
+    timeout-minutes: 240
     steps:
       - name: Checkout project
         uses: actions/checkout@v4
+        with:
+          lfs: true
 
       - name: Render 1080p 60fps MP4
         id: render
-        # 若在同一仓库内测试用 "./"；跨仓库调用改为 "<你的用户名>/godot-movie-mp4-action@v1"
         uses: ./
         with:
           godot-version: "4.4.1-stable"
           project-path: "."
           scene: ${{ inputs.scene }}
           quit-after: ${{ inputs.quit_after }}
-          intermediate-format: ${{ inputs.intermediate_format }}
-          rendering-method: "gl_compatibility"
+          crf: ${{ inputs.crf }}
           output-file: "dist/video_1080p60.mp4"
 
       - name: Upload MP4 artifact
@@ -44,3 +42,4 @@ jobs:
         with:
           name: godot-movie-1080p60
           path: ${{ steps.render.outputs.mp4-path }}
+          retention-days: 14
