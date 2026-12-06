@@ -1,23 +1,23 @@
-name: "Godot Movie to 1080p 60fps MP4"
-description: "使用 Godot 4 Movie Maker 在 GitHub Actions 中渲染并导出 1080p 60fps H.264 MP4 视频"
+name: "Godot Movie to 1080p 60fps MP4 (Full Quality Forward+)"
+description: "使用 Godot 4 Forward+ Vulkan 满血画质在 GitHub Actions 中渲染 1080p 60fps MP4"
 
 inputs:
   godot-version:
-    description: "Godot 版本号（如 4.3-stable、4.4.1-stable）"
+    description: "Godot 版本号"
     required: false
     default: "4.4.1-stable"
   project-path:
-    description: "Godot 项目目录（包含 project.godot）"
+    description: "Godot 项目目录"
     required: false
     default: "."
   scene:
-    description: "要渲染的场景路径（如 res://main.tscn，留空则使用项目主场景）"
+    description: "要渲染的场景路径（留空则使用主场景）"
     required: false
     default: ""
   output-file:
     description: "最终输出的 MP4 文件路径"
     required: false
-    default: "output/movie_1080p60.mp4"
+    default: "output/movie_1080p60_full.mp4"
   fps:
     description: "固定帧率"
     required: false
@@ -31,21 +31,13 @@ inputs:
     required: false
     default: "1080"
   quit-after:
-    description: "渲染指定帧数后自动退出（例如 60fps 渲染 10 秒填 600；0 表示由项目脚本自行 get_tree().quit()）"
+    description: "252秒 * 60fps = 15120 帧作为 4:10 MV 的安全兜底上限"
     required: false
-    default: "0"
-  rendering-method:
-    description: "渲染管线：gl_compatibility（CI 软渲染最稳最快）、mobile 或 forward_plus"
-    required: false
-    default: "gl_compatibility"
-  intermediate-format:
-    description: "Movie Maker 中间格式：avi（快，单文件上限 4GB）或 png（无损 PNG 序列 + WAV，适合长视频）"
-    required: false
-    default: "avi"
+    default: "15120"
   crf:
-    description: "FFmpeg libx264 CRF 画质参数（数值越小画质越高，推荐 16-20）"
+    description: "FFmpeg libx264 CRF 画质参数（15-16 接近视觉无损）"
     required: false
-    default: "18"
+    default: "16"
 
 outputs:
   mp4-path:
@@ -55,17 +47,20 @@ outputs:
 runs:
   using: "composite"
   steps:
-    - name: Install Xvfb, Mesa, and FFmpeg
+    - name: Install Weston, Mesa Vulkan (Lavapipe), and FFmpeg
       shell: bash
       run: |
         sudo apt-get update
         sudo apt-get install -y --no-install-recommends \
-          xvfb \
+          weston \
           ffmpeg \
-          libgl1-mesa-dri \
-          libglx-mesa0 \
           mesa-vulkan-drivers \
+          libvulkan1 \
           libfontconfig1 \
+          libwayland-client0 \
+          libwayland-cursor0 \
+          libwayland-egl1 \
+          libxkbcommon0 \
           unzip
 
     - name: Cache Godot binary
@@ -93,45 +88,47 @@ runs:
     - name: Import project resources
       shell: bash
       run: |
+        set -euo pipefail
         GODOT="$HOME/.local/godot/${{ inputs.godot-version }}/godot"
-        "$GODOT" --headless --path "${{ inputs.project-path }}" --import --quit
+        timeout 10m "$GODOT" --headless --path "${{ inputs.project-path }}" --import
 
-    - name: Render with Godot Movie Maker
+    - name: Render Full Quality Forward+ via Headless Weston
       shell: bash
       run: |
         set -euo pipefail
         GODOT="$HOME/.local/godot/${{ inputs.godot-version }}/godot"
-        TMP_DIR="$(mktemp -d)"
+        TMP_DIR="${{ runner.temp }}/godot_movie"
+        mkdir -p "$TMP_DIR/frames"
         echo "MOVIE_TMP_DIR=$TMP_DIR" >> "$GITHUB_ENV"
 
         W="${{ inputs.width }}"
         H="${{ inputs.height }}"
         FPS="${{ inputs.fps }}"
-        METHOD="${{ inputs.rendering-method }}"
-        FMT="${{ inputs.intermediate-format }}"
 
-        if [ "$METHOD" = "gl_compatibility" ]; then
-          DRIVER="opengl3"
-          export LIBGL_ALWAYS_SOFTWARE=1
-        else
-          DRIVER="vulkan"
-        fi
+        # 配置 Wayland 运行时目录并启动无头 Weston 合成器
+        export XDG_RUNTIME_DIR="/tmp/xdg-runtime-$$"
+        mkdir -p "$XDG_RUNTIME_DIR"
+        chmod 0700 "$XDG_RUNTIME_DIR"
+        export WAYLAND_DISPLAY="wayland-1"
 
-        if [ "$FMT" = "png" ]; then
-          mkdir -p "$TMP_DIR/frames"
-          MOVIE_TARGET="$TMP_DIR/frames/frame.png"
-        else
-          MOVIE_TARGET="$TMP_DIR/raw.avi"
-        fi
+        weston --backend=headless-backend.so --socket="$WAYLAND_DISPLAY" --width="$W" --height="$H" --idle-time=0 &
+        WESTON_PID=$!
+        trap 'kill $WESTON_PID 2>/dev/null || true' EXIT
+        sleep 2
+
+        # 强制使用 Mesa Lavapipe Vulkan 软光栅驱动（完整支持 Forward+ 所有后处理特性）
+        export VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/lvp_icd.x86_64.json
 
         ARGS=(
           --path "${{ inputs.project-path }}"
-          --write-movie "$MOVIE_TARGET"
+          --display-driver wayland
+          --rendering-driver vulkan
+          --rendering-method forward_plus
+          --write-movie "$TMP_DIR/frames/frame.png"
           --fixed-fps "$FPS"
           --resolution "${W}x${H}"
+          --windowed
           --disable-vsync
-          --rendering-driver "$DRIVER"
-          --rendering-method "$METHOD"
         )
 
         if [ "${{ inputs.quit-after }}" != "0" ] && [ -n "${{ inputs.quit-after }}" ]; then
@@ -142,9 +139,10 @@ runs:
           ARGS+=("${{ inputs.scene }}")
         fi
 
-        xvfb-run -a -s "-screen 0 ${W}x${H}x24" "$GODOT" "${ARGS[@]}"
+        # 满血 Forward+ 渲染 15,000 帧预留充足时间（180 分钟）
+        timeout 180m stdbuf -oL -eL "$GODOT" "${ARGS[@]}"
 
-    - name: Encode to 1080p 60fps MP4 via FFmpeg
+    - name: Encode High-Quality 1080p 60fps MP4 via FFmpeg
       shell: bash
       run: |
         set -euo pipefail
@@ -155,27 +153,28 @@ runs:
         H="${{ inputs.height }}"
         FPS="${{ inputs.fps }}"
         CRF="${{ inputs.crf }}"
-        FMT="${{ inputs.intermediate-format }}"
-        VF="scale=${W}:${H}:force_original_aspect_ratio=decrease,pad=${W}:${H}:(ow-iw)/2:(oh-ih)/2,format=yuv420p"
 
-        if [ "$FMT" = "png" ]; then
-          if [ -f "$MOVIE_TMP_DIR/frames/frame.wav" ]; then
-            ffmpeg -y -framerate "$FPS" -i "$MOVIE_TMP_DIR/frames/frame%08d.png" \
-              -i "$MOVIE_TMP_DIR/frames/frame.wav" \
-              -vf "$VF" -r "$FPS" \
-              -c:v libx264 -preset slow -crf "$CRF" -pix_fmt yuv420p \
-              -c:a aac -b:a 192k -movflags +faststart "$OUT"
-          else
-            ffmpeg -y -framerate "$FPS" -i "$MOVIE_TMP_DIR/frames/frame%08d.png" \
-              -vf "$VF" -r "$FPS" \
-              -c:v libx264 -preset slow -crf "$CRF" -pix_fmt yuv420p \
-              -movflags +faststart "$OUT"
-          fi
-        else
-          ffmpeg -y -i "$MOVIE_TMP_DIR/raw.avi" \
+        if [ ! -f "$MOVIE_TMP_DIR/frames/frame00000000.png" ]; then
+          echo "Error: No PNG frames generated by Godot."
+          exit 1
+        fi
+
+        # 使用 bt709 色彩空间标记 + CRF 16 + 320k AAC 音频，确保手机和播放器色彩准确、音质无损感
+        VF="scale=${W}:${H}:flags=lanczos:force_original_aspect_ratio=decrease,pad=${W}:${H}:(ow-iw)/2:(oh-ih)/2,format=yuv420p"
+
+        if [ -f "$MOVIE_TMP_DIR/frames/frame.wav" ]; then
+          ffmpeg -y -framerate "$FPS" -i "$MOVIE_TMP_DIR/frames/frame%08d.png" \
+            -i "$MOVIE_TMP_DIR/frames/frame.wav" \
             -vf "$VF" -r "$FPS" \
             -c:v libx264 -preset slow -crf "$CRF" -pix_fmt yuv420p \
-            -c:a aac -b:a 192k -movflags +faststart "$OUT"
+            -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+            -c:a aac -b:a 320k -movflags +faststart "$OUT"
+        else
+          ffmpeg -y -framerate "$FPS" -i "$MOVIE_TMP_DIR/frames/frame%08d.png" \
+            -vf "$VF" -r "$FPS" \
+            -c:v libx264 -preset slow -crf "$CRF" -pix_fmt yuv420p \
+            -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+            -movflags +faststart "$OUT"
         fi
 
         rm -rf "$MOVIE_TMP_DIR"
